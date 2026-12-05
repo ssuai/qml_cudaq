@@ -2,7 +2,8 @@
 
 Static checks (fast, always run):
 - every numbered example of the book (EXAMPLES below) has exactly one notebook, named after it;
-- notebooks are stored clean (no outputs), with a Python 3 kernelspec and a title "# Example N.M ...";
+- notebooks are stored with the outputs of one top-to-bottom run without errors (or with no outputs),
+  with a Python 3 kernelspec and a title "# Example N.M ...";
 - no CUDA-Q API that the notebooks agreed not to use, no notebook globals named like gates;
 - an "Open in Colab" badge pointing at the notebook itself, and figures that exist in figures/.
 
@@ -85,12 +86,18 @@ def test_file_name(path):
 
 
 @pytest.mark.parametrize("path", NOTEBOOKS, ids=rel)
-def test_valid_and_clean(path):
+def test_valid_and_outputs_from_one_run(path):
     nb = nbformat.read(path, as_version=4)
     nbformat.validate(nb)
+    counts = [c.get("execution_count") for c in code_cells(nb)]
+    if any(n is not None for n in counts):
+        assert counts == list(range(1, len(counts) + 1)), \
+            f"outputs are not from one top-to-bottom run (execution counts {counts}); run tools/execute_notebooks.py"
     for i, c in enumerate(code_cells(nb)):
-        assert not c.get("outputs"), f"code cell {i} has stored outputs"
-        assert c.get("execution_count") is None, f"code cell {i} has an execution_count"
+        for o in c.get("outputs", []):
+            assert o.get("output_type") != "error", f"code cell {i} has a stored error"
+            assert not (o.get("output_type") == "stream" and o.get("name") == "stderr"), \
+                f"code cell {i} has stored stderr output"
     ks = nb.metadata.get("kernelspec", {})
     assert ks.get("language") == "python" and ks.get("name") == "python3"
 

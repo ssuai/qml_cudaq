@@ -25,7 +25,7 @@ jupyter lab ex3-9_grover_search.ipynb
   - pip 휠은 Linux(x86_64, aarch64)와 Apple silicon macOS에서 설치됩니다.
   - Intel Mac과 Windows에서는 Colab, WSL2(Ubuntu), NVIDIA의 CUDA-Q Docker 이미지 중 하나를 쓰세요.
   - 노트북은 `set_target`을 호출하지 않습니다. GPU가 있으면 GPU 시뮬레이터, 없으면 CPU 시뮬레이터로 실행됩니다.
-- **실행 방법:** 노트북은 출력 없이 저장되어 있습니다. 위에서부터 차례로(Run All) 실행하세요.
+- **실행 방법:** 노트북에는 nudaq로 한 번 실행한 출력(그림 포함)이 저장되어 있어서, GitHub에서 바로 결과를 볼 수 있습니다. 직접 실행할 때는 위에서부터 차례로(Run All) 실행하세요.
 - **실행 시간:** 노트북 하나가 노트북 PC의 CPU에서 대략 2분 안에 끝나도록 만들었습니다. 예제 2.1과 2.2는 `observe` 호출이 많아 조금 더 걸립니다.
 
 ## 2. 노트북 목록
@@ -132,9 +132,11 @@ python -m pytest -m "not execute"            # 정적 검사만 (몇 초)
 QML_CUDAQ=real python -m pytest              # 설치된 실제 CUDA-Q로 노트북 실행 (USE_CUDAQ=1)
 ```
 
+노트북을 고친 뒤에는 `python tools/execute_notebooks.py`로 다시 실행해 저장된 출력을 갱신하세요(nudaq로 실행, 약 4분).
+
 `tests/test_notebooks.py`가 하는 일은 다음과 같습니다. GitHub Actions도 푸시할 때마다 같은 테스트를 nudaq로 실행합니다.
 - 모든 교재 예제에 노트북이 하나씩 있는지 확인합니다.
-- 파일 이름, 제목, Colab 버튼, `USE_CUDAQ` 전환과 `import nudaq as cudaq`, 그림 링크, 출력 없이 저장됐는지, 쓰지 않기로 한 API를 썼는지, 게이트 이름과 같은 전역 이름이 있는지, 그림 수와 Key takeaways가 있는지 확인합니다.
+- 파일 이름, 제목, Colab 버튼, `USE_CUDAQ` 전환과 `import nudaq as cudaq`, 그림 링크, 저장된 출력이 오류 없는 한 번의 실행에서 나왔는지, 쓰지 않기로 한 API를 썼는지, 게이트 이름과 같은 전역 이름이 있는지, 그림 수와 Key takeaways가 있는지 확인합니다.
 - 노트북을 처음부터 끝까지 실행해 봅니다. 기본값으로는 [nudaq](https://github.com/ssuai/nudaq)를 쓰고, `QML_CUDAQ=real`을 주면 설치된 CUDA-Q를 씁니다. nudaq로 통과해도 실제 CUDA-Q에서 동작한다는 보장은 없습니다.
 
 ## 7. 라이선스
@@ -170,7 +172,7 @@ jupyter lab ex3-9_grover_search.ipynb
   - The pip wheel installs on Linux (x86_64, aarch64) and on Apple-silicon macOS.
   - On Intel Macs and Windows, use Colab, WSL2 (Ubuntu) or NVIDIA's CUDA-Q Docker image.
   - The notebooks do not call `set_target`. They run on a GPU simulator if a GPU is present, and on a CPU simulator otherwise.
-- **How to run:** The notebooks are stored without outputs. Run them top to bottom (Run All).
+- **How to run:** The notebooks are stored with the outputs (figures included) of one run on nudaq, so you can read the results on GitHub. When you run them yourself, run them top to bottom (Run All).
 - **Run time:** Each notebook is designed to finish in about 2 minutes on a laptop CPU. Examples 2.1 and 2.2 take a little longer because they make many `observe` calls.
 
 ## 2. Notebooks
@@ -277,9 +279,11 @@ python -m pytest -m "not execute"            # static checks only (seconds)
 QML_CUDAQ=real python -m pytest              # run the notebooks on an installed CUDA-Q (USE_CUDAQ=1)
 ```
 
+After changing a notebook, refresh its stored outputs with `python tools/execute_notebooks.py` (runs on nudaq, about 4 minutes).
+
 What `tests/test_notebooks.py` does (GitHub Actions runs the same tests on nudaq for every push):
 - Every book example has exactly one notebook.
-- File name, title, Colab badge, the `USE_CUDAQ` switch and `import nudaq as cudaq`, figure links, stored without outputs, no APIs that are not used, no notebook-level names equal to gate names, the number of figures and a Key takeaways section.
+- File name, title, Colab badge, the `USE_CUDAQ` switch and `import nudaq as cudaq`, figure links, stored outputs that come from one run without errors, no APIs that are not used, no notebook-level names equal to gate names, the number of figures and a Key takeaways section.
 - Each notebook runs top to bottom. By default it runs on [nudaq](https://github.com/ssuai/nudaq); with `QML_CUDAQ=real` it uses the installed CUDA-Q. Passing on nudaq does not guarantee that a notebook works on the real CUDA-Q.
 
 ## 7. License
