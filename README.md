@@ -6,7 +6,11 @@
 
 ## 1. 빠른 시작
 
-**Google Colab:** 아래 표의 *Open in Colab* 버튼을 누르고 위에서부터 차례로(Run All) 실행하세요. 첫 코드 셀이 CUDA-Q를 설치합니다(1분쯤 걸림).
+**시뮬레이터:** 노트북은 기본으로 [nudaq](https://github.com/ssuai/nudaq)에서 실행됩니다. nudaq는 numpy로 만든 CUDA-Q 대용품으로, 이 노트북들에서는 같은 결과를 내지만 실제 CUDA-Q는 아닙니다.
+- 첫 코드 셀이 nudaq가 없으면 설치하고(몇 초), 설정 셀이 `import nudaq as cudaq`로 불러옵니다. API가 같아서 그 아래 코드는 두 경우 모두 똑같습니다. 설정 셀에 `target: nudaq-numpy`가 출력됩니다.
+- **실제 CUDA-Q로 실행하려면** 첫 코드 셀의 `USE_CUDAQ`를 `True`로 바꾸거나 환경 변수 `USE_CUDAQ=1`을 주세요. CUDA-Q가 없으면 그 셀이 설치합니다(1분쯤 걸림). Colab에서 설치한 뒤 `import cudaq`가 실패하면 런타임을 다시 시작하고 다시 실행하세요.
+
+**Google Colab:** 아래 표의 *Open in Colab* 버튼을 누르고 위에서부터 차례로(Run All) 실행하세요.
 
 **내 컴퓨터:**
 
@@ -17,14 +21,9 @@ pip install -r requirements.txt jupyterlab
 jupyter lab ex3-9_grover_search.ipynb
 ```
 
-- **CUDA-Q 설치 환경**
+- **CUDA-Q 설치 환경** (`USE_CUDAQ`를 쓸 때)
   - pip 휠은 Linux(x86_64, aarch64)와 Apple silicon macOS에서 설치됩니다.
   - Intel Mac과 Windows에서는 Colab, WSL2(Ubuntu), NVIDIA의 CUDA-Q Docker 이미지 중 하나를 쓰세요.
-  - CUDA-Q를 설치할 수 없으면 numpy로 만든 대용품 [nudaq](https://pypi.org/project/nudaq/)로 노트북을 그대로 실행할 수 있습니다. 결과는 같지만 실제 CUDA-Q는 아닙니다.
-    ```bash
-    pip install nudaq numpy scipy matplotlib scikit-learn jupyterlab
-    PYTHONPATH="$(python -m nudaq path)" jupyter lab   # 노트북의 import cudaq가 nudaq를 불러옴
-    ```
   - 노트북은 `set_target`을 호출하지 않습니다. GPU가 있으면 GPU 시뮬레이터, 없으면 CPU 시뮬레이터로 실행됩니다.
 - **실행 방법:** 노트북은 출력 없이 저장되어 있습니다. 위에서부터 차례로(Run All) 실행하세요.
 - **실행 시간:** 노트북 하나가 노트북 PC의 CPU에서 대략 2분 안에 끝나도록 만들었습니다. 예제 2.1과 2.2는 `observe` 호출이 많아 조금 더 걸립니다.
@@ -130,12 +129,12 @@ def textbook_state(kernel, *args):
 pip install -r requirements-dev.txt          # CUDA-Q 없이 nudaq로 실행
 python -m pytest                             # 전체 (약 4분)
 python -m pytest -m "not execute"            # 정적 검사만 (몇 초)
-QML_CUDAQ=real python -m pytest              # 설치된 실제 CUDA-Q로 노트북 실행
+QML_CUDAQ=real python -m pytest              # 설치된 실제 CUDA-Q로 노트북 실행 (USE_CUDAQ=1)
 ```
 
 `tests/test_notebooks.py`가 하는 일은 다음과 같습니다. GitHub Actions도 푸시할 때마다 같은 테스트를 nudaq로 실행합니다.
 - 모든 교재 예제에 노트북이 하나씩 있는지 확인합니다.
-- 파일 이름, 제목, Colab 버튼, 그림 링크, 출력 없이 저장됐는지, 쓰지 않기로 한 API를 썼는지, 게이트 이름과 같은 전역 이름이 있는지, 그림 수와 Key takeaways가 있는지 확인합니다.
+- 파일 이름, 제목, Colab 버튼, `USE_CUDAQ` 전환과 `import nudaq as cudaq`, 그림 링크, 출력 없이 저장됐는지, 쓰지 않기로 한 API를 썼는지, 게이트 이름과 같은 전역 이름이 있는지, 그림 수와 Key takeaways가 있는지 확인합니다.
 - 노트북을 처음부터 끝까지 실행해 봅니다. 기본값으로는 [nudaq](https://github.com/ssuai/nudaq)를 쓰고, `QML_CUDAQ=real`을 주면 설치된 CUDA-Q를 씁니다. nudaq로 통과해도 실제 CUDA-Q에서 동작한다는 보장은 없습니다.
 
 ## 7. 라이선스
@@ -152,7 +151,11 @@ QML_CUDAQ=real python -m pytest              # 설치된 실제 CUDA-Q로 노트
 
 ## 1. Quick start
 
-**Google Colab:** click the *Open in Colab* button in the table below and run the notebook top to bottom (Run All). The first code cell installs CUDA-Q (about a minute).
+**Simulator:** by default the notebooks run on [nudaq](https://github.com/ssuai/nudaq), a numpy stand-in for CUDA-Q. It gives the same results in these notebooks but is not CUDA-Q.
+- The first code cell installs nudaq if it is missing (a few seconds), and the setup cell loads it with `import nudaq as cudaq`. The API is the same, so the code below is identical in both cases. The setup cell prints `target: nudaq-numpy`.
+- **To run on the real CUDA-Q,** set `USE_CUDAQ` to `True` in the first code cell, or set the environment variable `USE_CUDAQ=1`. That cell installs CUDA-Q if it is missing (about a minute). On Colab, if `import cudaq` fails after the install, restart the runtime and run again.
+
+**Google Colab:** click the *Open in Colab* button in the table below and run the notebook top to bottom (Run All).
 
 **Your own computer:**
 
@@ -163,14 +166,9 @@ pip install -r requirements.txt jupyterlab
 jupyter lab ex3-9_grover_search.ipynb
 ```
 
-- **Where CUDA-Q installs**
+- **Where CUDA-Q installs** (when you use `USE_CUDAQ`)
   - The pip wheel installs on Linux (x86_64, aarch64) and on Apple-silicon macOS.
   - On Intel Macs and Windows, use Colab, WSL2 (Ubuntu) or NVIDIA's CUDA-Q Docker image.
-  - Where CUDA-Q cannot be installed, the notebooks run unchanged on [nudaq](https://pypi.org/project/nudaq/), a numpy stand-in. It gives the same results but is not CUDA-Q.
-    ```bash
-    pip install nudaq numpy scipy matplotlib scikit-learn jupyterlab
-    PYTHONPATH="$(python -m nudaq path)" jupyter lab   # the notebooks' import cudaq loads nudaq
-    ```
   - The notebooks do not call `set_target`. They run on a GPU simulator if a GPU is present, and on a CPU simulator otherwise.
 - **How to run:** The notebooks are stored without outputs. Run them top to bottom (Run All).
 - **Run time:** Each notebook is designed to finish in about 2 minutes on a laptop CPU. Examples 2.1 and 2.2 take a little longer because they make many `observe` calls.
@@ -276,12 +274,12 @@ Follow these when you change a notebook or add an example. A CUDA-Q kernel is no
 pip install -r requirements-dev.txt          # runs on nudaq, no CUDA-Q needed
 python -m pytest                             # everything (about 4 minutes)
 python -m pytest -m "not execute"            # static checks only (seconds)
-QML_CUDAQ=real python -m pytest              # run the notebooks on an installed CUDA-Q
+QML_CUDAQ=real python -m pytest              # run the notebooks on an installed CUDA-Q (USE_CUDAQ=1)
 ```
 
 What `tests/test_notebooks.py` does (GitHub Actions runs the same tests on nudaq for every push):
 - Every book example has exactly one notebook.
-- File name, title, Colab badge, figure links, stored without outputs, no APIs that are not used, no notebook-level names equal to gate names, the number of figures and a Key takeaways section.
+- File name, title, Colab badge, the `USE_CUDAQ` switch and `import nudaq as cudaq`, figure links, stored without outputs, no APIs that are not used, no notebook-level names equal to gate names, the number of figures and a Key takeaways section.
 - Each notebook runs top to bottom. By default it runs on [nudaq](https://github.com/ssuai/nudaq); with `QML_CUDAQ=real` it uses the installed CUDA-Q. Passing on nudaq does not guarantee that a notebook works on the real CUDA-Q.
 
 ## 7. License

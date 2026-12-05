@@ -9,8 +9,9 @@ Static checks (fast, always run):
 Execution (marked `execute`):
 - each notebook runs top to bottom without errors.
 - Backend: QML_CUDAQ=nudaq (default) runs against nudaq (`pip install nudaq`), a numpy
-  stand-in for CUDA-Q, through its `cudaq` alias package (skipped if nudaq is not installed);
-  QML_CUDAQ=real runs against an installed CUDA-Q (skipped if `cudaq` is not importable).
+  stand-in for CUDA-Q, as the notebooks do by default (skipped if nudaq is not installed);
+  QML_CUDAQ=real sets USE_CUDAQ=1 so the notebooks use an installed CUDA-Q (skipped if
+  `cudaq` is not importable).
 
 Run:
   python -m pytest tests/test_notebooks.py               # static + execution with nudaq
@@ -140,6 +141,16 @@ def test_has_figures_and_takeaways(path):
 
 
 @pytest.mark.parametrize("path", NOTEBOOKS, ids=rel)
+def test_simulator_switch(path):
+    nb = nbformat.read(path, as_version=4)
+    code = code_cells(nb)
+    assert "USE_CUDAQ" in code[0].source, "the first code cell must define USE_CUDAQ"
+    assert "import nudaq as cudaq" in code[1].source, "the setup cell must import nudaq as cudaq unless USE_CUDAQ"
+    src = "\n".join(c.source for c in code)
+    assert not re.search(r"^\s*from cudaq\b", src, re.M), "use cudaq.<name>: `from cudaq import` fails with nudaq"
+
+
+@pytest.mark.parametrize("path", NOTEBOOKS, ids=rel)
 def test_colab_badge(path):
     nb = nbformat.read(path, as_version=4)
     url = f"https://colab.research.google.com/github/{REPO}/blob/main/{rel(path)}"
@@ -172,9 +183,10 @@ def test_executes(path, tmp_path, monkeypatch):
     nbclient = pytest.importorskip("nbclient")
     backend = _backend()
     if backend == "nudaq":
-        nudaq = pytest.importorskip("nudaq")
-        monkeypatch.setenv("PYTHONPATH", nudaq.alias_path() + os.pathsep + os.environ.get("PYTHONPATH", ""))
+        pytest.importorskip("nudaq")
+        monkeypatch.delenv("USE_CUDAQ", raising=False)
     else:
+        monkeypatch.setenv("USE_CUDAQ", "1")
         probe = subprocess.run([sys.executable, "-c", "import cudaq; print(cudaq.__name__)"],
                                capture_output=True, text=True)
         if probe.returncode != 0 or probe.stdout.strip() != "cudaq":

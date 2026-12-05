@@ -1,6 +1,7 @@
-# Notebooks
-cudaq            # Linux x86_64/aarch64 or Apple-silicon macOS; Google Colab installs it from the notebook
+# Notebooks (they run on nudaq by default; see USE_CUDAQ in the first code cell)
+nudaq
 numpy
 scipy
 matplotlib
 scikit-learn
+# cudaq          # the real CUDA-Q, for USE_CUDAQ=1: Linux x86_64/aarch64 or Apple-silicon macOS
