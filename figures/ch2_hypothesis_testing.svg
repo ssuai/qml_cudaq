@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="684" height="365.2" viewBox="0 0 342 182.6">
+<g id="figure" transform="translate(-47.9,-243.1)">
+<g id="graphics">
+<path d="M158.12 259.96L158.12 407.88M271.52 259.96L271.52 407.88" fill="none" stroke="#000000" stroke-width="0.853" stroke-dasharray=".85308 2.1332"/>
+<path d="M86.06 286.59C86.06 282.82 83.00 279.76 79.23 279.76C75.46 279.76 72.40 282.82 72.40 286.59C72.40 290.36 75.46 293.41 79.23 293.41C83.00 293.41 86.06 290.36 86.06 286.59" fill="none" stroke="#000000" stroke-width="0.853"/>
+<path d="M105.78 300.39C105.78 296.62 102.72 293.57 98.95 293.57C95.18 293.57 92.13 296.62 92.13 300.39C92.13 304.16 95.18 307.22 98.95 307.22C102.72 307.22 105.78 304.16 105.78 300.39" fill="none" stroke="#000000" stroke-width="0.853"/>
+<path d="M105.78 328.00C105.78 324.23 102.72 321.18 98.95 321.18C95.18 321.18 92.13 324.23 92.13 328.00C92.13 331.77 95.18 334.83 98.95 334.83C102.72 334.83 105.78 331.77 105.78 328.00" fill="none" stroke="#000000" stroke-width="0.853"/>
+<path d="M145.22 410.83C145.22 407.06 142.17 404.01 138.40 404.01C134.63 404.01 131.57 407.06 131.57 410.83C131.57 414.60 134.63 417.66 138.40 417.66C142.17 417.66 145.22 414.60 145.22 410.83" fill="none" stroke="#000000" stroke-width="0.853"/>
+<path d="M204.39 286.59C204.39 282.82 201.33 279.76 197.56 279.76C193.79 279.76 190.74 282.82 190.74 286.59C190.74 290.36 193.79 293.41 197.56 293.41C201.33 293.41 204.39 290.36 204.39 286.59" fill="none" stroke="#000000" stroke-width="0.853"/>
+<path d="M224.11 300.39C224.11 296.62 221.05 293.56 217.28 293.56C213.51 293.56 210.46 296.62 210.46 300.39C210.46 304.16 213.51 307.22 217.28 307.22C221.05 307.22 224.11 304.16 224.11 300.39" fill="none" stroke="#000000" stroke-width="0.853"/>
+<path d="M224.11 328.00C224.11 324.23 221.05 321.17 217.28 321.17C213.51 321.17 210.46 324.23 210.46 328.00C210.46 331.77 213.51 334.83 217.28 334.83C221.05 334.83 224.11 331.77 224.11 328.00" fill="none" stroke="#000000" stroke-width="0.853"/>
+<path d="M263.55 410.83C263.55 407.06 260.50 404.00 256.73 404.00C252.96 404.00 249.90 407.06 249.90 410.83C249.90 414.60 252.96 417.66 256.73 417.66C260.50 417.66 263.55 414.60 263.55 410.83" fill="none" stroke="#000000" stroke-width="0.853"/>
+<path d="M322.72 286.59C322.72 282.82 319.66 279.76 315.89 279.76C312.12 279.76 309.07 282.82 309.07 286.59C309.07 290.36 312.12 293.41 315.89 293.41C319.66 293.41 322.72 290.36 322.72 286.59" fill="none" stroke="#000000" stroke-width="0.853"/>
+<path d="M342.44 300.39C342.44 296.62 339.38 293.56 335.61 293.56C331.84 293.56 328.79 296.62 328.79 300.39C328.79 304.16 331.84 307.22 335.61 307.22C339.38 307.22 342.44 304.16 342.44 300.39" fill="none" stroke="#000000" stroke-width="0.853"/>
+<path d="M342.44 328.00C342.44 324.23 339.38 321.17 335.61 321.17C331.84 321.17 328.79 324.23 328.79 328.00C328.79 331.77 331.84 334.83 335.61 334.83C339.38 334.83 342.44 331.77 342.44 328.00" fill="none" stroke="#000000" stroke-width="0.853"/>
+<path d="M381.88 410.83C381.88 407.06 378.83 404.00 375.06 404.00C371.28 404.00 368.23 407.06 368.23 410.83C368.23 414.60 371.28 417.66 375.06 417.66C378.83 417.66 381.88 414.60 381.88 410.83" fill="none" stroke="#000000" stroke-width="0.853"/>
+</g>
+<g id="labels" font-family="Inter" fill="#000000">
+<text x="98.95" y="258.32" font-size="5.44" text-anchor="middle"><tspan>Hypothesis 1:</tspan></text>
+<text x="98.96" y="266.32" font-size="5.44" text-anchor="middle"><tspan>Even numbers</tspan></text>
+<text x="212.31" y="257.66" font-size="5.44" text-anchor="middle"><tspan>Hypothesis 2:</tspan></text>
+<text x="212.3" y="265.66" font-size="5.44" text-anchor="middle"><tspan>Multiples of 4</tspan></text>
+<text x="333.4" y="258.33" font-size="5.44" text-anchor="middle"><tspan>Hypothesis 3:</tspan></text>
+<text x="333.41" y="266.32" font-size="5.44" text-anchor="middle"><tspan>Powers to the 2</tspan></text>
+<text x="59.51" y="289.55" font-size="5.44" text-anchor="middle"><tspan>2</tspan></text>
+<text x="79.23" y="289.55" font-size="5.44" text-anchor="middle"><tspan>4</tspan></text>
+<text x="98.95" y="289.55" font-size="5.44" text-anchor="middle"><tspan>6</tspan></text>
+<text x="118.67" y="289.55" font-size="5.44" text-anchor="middle"><tspan>8</tspan></text>
+<text x="138.39" y="289.55" font-size="5.44" text-anchor="middle"><tspan>10</tspan></text>
+<text x="59.51" y="303.35" font-size="5.44" text-anchor="middle"><tspan>12</tspan></text>
+<text x="79.23" y="303.35" font-size="5.44" text-anchor="middle"><tspan>14</tspan></text>
+<text x="98.95" y="303.35" font-size="5.44" text-anchor="middle"><tspan>16</tspan></text>
+<text x="118.66" y="303.35" font-size="5.44" text-anchor="middle"><tspan>18</tspan></text>
+<text x="138.38" y="303.35" font-size="5.44" text-anchor="middle"><tspan>20</tspan></text>
+<text x="59.51" y="317.15" font-size="5.44" text-anchor="middle"><tspan>22</tspan></text>
+<text x="79.23" y="317.15" font-size="5.44" text-anchor="middle"><tspan>24</tspan></text>
+<text x="98.95" y="317.15" font-size="5.44" text-anchor="middle"><tspan>26</tspan></text>
+<text x="118.66" y="317.15" font-size="5.44" text-anchor="middle"><tspan>28</tspan></text>
+<text x="138.38" y="317.15" font-size="5.44" text-anchor="middle"><tspan>30</tspan></text>
+<text x="59.51" y="330.96" font-size="5.44" text-anchor="middle"><tspan>32</tspan></text>
+<text x="79.23" y="330.96" font-size="5.44" text-anchor="middle"><tspan>34</tspan></text>
+<text x="98.95" y="330.96" font-size="5.44" text-anchor="middle"><tspan>36</tspan></text>
+<text x="118.67" y="330.96" font-size="5.44" text-anchor="middle"><tspan>38</tspan></text>
+<text x="138.38" y="330.96" font-size="5.44" text-anchor="middle"><tspan>40</tspan></text>
+<text x="59.51" y="344.77" font-size="5.44" text-anchor="middle"><tspan>42</tspan></text>
+<text x="79.23" y="344.77" font-size="5.44" text-anchor="middle"><tspan>44</tspan></text>
+<text x="98.95" y="344.77" font-size="5.44" text-anchor="middle"><tspan>46</tspan></text>
+<text x="118.67" y="344.77" font-size="5.44" text-anchor="middle"><tspan>48</tspan></text>
+<text x="138.39" y="344.77" font-size="5.44" text-anchor="middle"><tspan>50</tspan></text>
+<text x="59.51" y="358.57" font-size="5.44" text-anchor="middle"><tspan>52</tspan></text>
+<text x="79.23" y="358.57" font-size="5.44" text-anchor="middle"><tspan>54</tspan></text>
+<text x="98.95" y="358.57" font-size="5.44" text-anchor="middle"><tspan>56</tspan></text>
+<text x="118.67" y="358.57" font-size="5.44" text-anchor="middle"><tspan>58</tspan></text>
+<text x="138.38" y="358.57" font-size="5.44" text-anchor="middle"><tspan>60</tspan></text>
+<text x="59.51" y="372.37" font-size="5.44" text-anchor="middle"><tspan>62</tspan></text>
+<text x="79.23" y="372.37" font-size="5.44" text-anchor="middle"><tspan>64</tspan></text>
+<text x="98.95" y="372.37" font-size="5.44" text-anchor="middle"><tspan>66</tspan></text>
+<text x="118.67" y="372.37" font-size="5.44" text-anchor="middle"><tspan>68</tspan></text>
+<text x="138.39" y="372.37" font-size="5.44" text-anchor="middle"><tspan>70</tspan></text>
+<text x="59.51" y="386.18" font-size="5.44" text-anchor="middle"><tspan>72</tspan></text>
+<text x="79.23" y="386.18" font-size="5.44" text-anchor="middle"><tspan>74</tspan></text>
+<text x="98.95" y="386.18" font-size="5.44" text-anchor="middle"><tspan>76</tspan></text>
+<text x="118.67" y="386.18" font-size="5.44" text-anchor="middle"><tspan>78</tspan></text>
+<text x="138.39" y="386.18" font-size="5.44" text-anchor="middle"><tspan>80</tspan></text>
+<text x="59.51" y="399.98" font-size="5.44" text-anchor="middle"><tspan>82</tspan></text>
+<text x="79.23" y="399.98" font-size="5.44" text-anchor="middle"><tspan>84</tspan></text>
+<text x="98.95" y="399.98" font-size="5.44" text-anchor="middle"><tspan>86</tspan></text>
+<text x="118.67" y="399.98" font-size="5.44" text-anchor="middle"><tspan>88</tspan></text>
+<text x="138.39" y="399.98" font-size="5.44" text-anchor="middle"><tspan>90</tspan></text>
+<text x="59.51" y="413.79" font-size="5.44" text-anchor="middle"><tspan>92</tspan></text>
+<text x="79.23" y="413.79" font-size="5.44" text-anchor="middle"><tspan>94</tspan></text>
+<text x="98.95" y="413.79" font-size="5.44" text-anchor="middle"><tspan>96</tspan></text>
+<text x="118.67" y="413.79" font-size="5.44" text-anchor="middle"><tspan>98</tspan></text>
+<text x="138.38" y="413.79" font-size="5.44" text-anchor="middle"><tspan>100</tspan></text>
+<text x="197.57" y="289.54" font-size="5.44" text-anchor="middle"><tspan>4</tspan></text>
+<text x="237.01" y="289.54" font-size="5.44" text-anchor="middle"><tspan>8</tspan></text>
+<text x="177.84" y="303.35" font-size="5.44" text-anchor="middle"><tspan>12</tspan></text>
+<text x="217.28" y="303.35" font-size="5.44" text-anchor="middle"><tspan>16</tspan></text>
+<text x="256.72" y="303.35" font-size="5.44" text-anchor="middle"><tspan>20</tspan></text>
+<text x="197.56" y="317.15" font-size="5.44" text-anchor="middle"><tspan>24</tspan></text>
+<text x="237.0" y="317.15" font-size="5.44" text-anchor="middle"><tspan>28</tspan></text>
+<text x="177.84" y="330.96" font-size="5.44" text-anchor="middle"><tspan>32</tspan></text>
+<text x="217.28" y="330.96" font-size="5.44" text-anchor="middle"><tspan>36</tspan></text>
+<text x="256.72" y="330.96" font-size="5.44" text-anchor="middle"><tspan>40</tspan></text>
+<text x="197.56" y="344.76" font-size="5.44" text-anchor="middle"><tspan>44</tspan></text>
+<text x="237.0" y="344.76" font-size="5.44" text-anchor="middle"><tspan>48</tspan></text>
+<text x="177.84" y="358.57" font-size="5.44" text-anchor="middle"><tspan>52</tspan></text>
+<text x="217.28" y="358.57" font-size="5.44" text-anchor="middle"><tspan>56</tspan></text>
+<text x="256.72" y="358.57" font-size="5.44" text-anchor="middle"><tspan>60</tspan></text>
+<text x="197.56" y="372.37" font-size="5.44" text-anchor="middle"><tspan>64</tspan></text>
+<text x="237.0" y="372.37" font-size="5.44" text-anchor="middle"><tspan>68</tspan></text>
+<text x="177.84" y="386.18" font-size="5.44" text-anchor="middle"><tspan>72</tspan></text>
+<text x="217.28" y="386.18" font-size="5.44" text-anchor="middle"><tspan>76</tspan></text>
+<text x="256.72" y="386.18" font-size="5.44" text-anchor="middle"><tspan>80</tspan></text>
+<text x="197.56" y="399.98" font-size="5.44" text-anchor="middle"><tspan>84</tspan></text>
+<text x="237.0" y="399.98" font-size="5.44" text-anchor="middle"><tspan>88</tspan></text>
+<text x="177.84" y="413.79" font-size="5.44" text-anchor="middle"><tspan>92</tspan></text>
+<text x="217.28" y="413.79" font-size="5.44" text-anchor="middle"><tspan>96</tspan></text>
+<text x="256.72" y="413.79" font-size="5.44" text-anchor="middle"><tspan>100</tspan></text>
+<text x="286.31" y="289.54" font-size="5.44" text-anchor="middle"><tspan>1</tspan></text>
+<text x="315.89" y="289.54" font-size="5.44" text-anchor="middle"><tspan>4</tspan></text>
+<text x="365.19" y="289.54" font-size="5.44" text-anchor="middle"><tspan>9</tspan></text>
+<text x="335.61" y="303.35" font-size="5.44" text-anchor="middle"><tspan>16</tspan></text>
+<text x="325.75" y="317.15" font-size="5.44" text-anchor="middle"><tspan>25</tspan></text>
+<text x="335.61" y="330.96" font-size="5.44" text-anchor="middle"><tspan>36</tspan></text>
+<text x="365.2" y="344.76" font-size="5.44" text-anchor="middle"><tspan>49</tspan></text>
+<text x="315.89" y="358.57" font-size="5.44" text-anchor="middle"><tspan>64</tspan></text>
+<text x="286.31" y="386.18" font-size="5.44" text-anchor="middle"><tspan>81</tspan></text>
+<text x="375.05" y="413.79" font-size="5.44" text-anchor="middle"><tspan>100</tspan></text>
+</g>
+</g>
+</svg>

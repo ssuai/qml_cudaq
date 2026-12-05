@@ -1,0 +1,10 @@
+# Tests (CUDA-Q is not needed: the notebooks run on nudaq, a numpy stand-in)
+nudaq
+numpy
+scipy
+matplotlib
+scikit-learn
+pytest
+nbformat
+nbclient
+ipykernel

@@ -1,0 +1,6 @@
+# Notebooks
+cudaq            # Linux x86_64/aarch64 or Apple-silicon macOS; Google Colab installs it from the notebook
+numpy
+scipy
+matplotlib
+scikit-learn
