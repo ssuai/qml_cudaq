@@ -7,7 +7,7 @@
 ## 1. 빠른 시작
 
 **시뮬레이터:** 노트북은 기본으로 [nudaq](https://github.com/ssuai/nudaq)에서 실행됩니다. nudaq는 numpy로 만든 CUDA-Q 대용품으로, 이 노트북들에서는 같은 결과를 내지만 실제 CUDA-Q는 아닙니다.
-- 첫 코드 셀이 nudaq가 없으면 설치하고(몇 초), 설정 셀이 `import nudaq as cudaq`로 불러옵니다. API가 같아서 그 아래 코드는 두 경우 모두 똑같습니다. 설정 셀에 `target: nudaq-numpy`가 출력됩니다.
+- 첫 코드 셀이 nudaq가 없으면 설치하고(몇 초), 설정 셀이 `import nudaq as cudaq`로 불러옵니다. API가 같아서 그 아래 코드는 두 경우 모두 똑같습니다. 설정 셀은 쓰는 패키지와 버전을 `nudaq 0.2.0 | target: nudaq-numpy`처럼 출력합니다.
 - **실제 CUDA-Q로 실행하려면** 첫 코드 셀의 `USE_CUDAQ`를 `True`로 바꾸거나 환경 변수 `USE_CUDAQ=1`을 주세요. CUDA-Q가 없으면 그 셀이 설치합니다(1분쯤 걸림). Colab에서 설치한 뒤 `import cudaq`가 실패하면 런타임을 다시 시작하고 다시 실행하세요.
 
 **Google Colab:** 아래 표의 *Open in Colab* 버튼을 누르고 위에서부터 차례로(Run All) 실행하세요.
@@ -66,7 +66,7 @@ jupyter lab ex3-9_grover_search.ipynb
 노트북 본문은 영어로 작성했고, 대체로 아래 순서를 따릅니다.
 
 1. **제목과 학습 목표:** 예제가 교재의 어느 절에 속하는지, 무엇을 보게 되는지 소개합니다.
-2. **설정:** 패키지를 불러오고, CUDA-Q 버전과 실행 타깃을 출력하고, 난수 시드를 고정합니다.
+2. **설정:** 패키지를 불러오고, 쓰는 패키지(nudaq 또는 cudaq)의 버전과 실행 타깃을 출력하고, 난수 시드를 고정합니다.
 3. **교재 설정과 핵심 수식:** 예제의 설정을 풀어 쓰고 사용할 수식을 정리합니다.
 4. **numpy 기준 계산:** 교재의 수치를 numpy로 재현합니다.
 5. **CUDA-Q 구현:** `@cudaq.kernel`로 회로를 만들고 `cudaq.draw`로 그립니다. 그다음 `get_state`, `sample`, `observe` 중 필요한 것으로 결과를 얻습니다.
@@ -152,7 +152,7 @@ QML_CUDAQ=real python -m pytest              # 설치된 실제 CUDA-Q로 노트
 ## 1. Quick start
 
 **Simulator:** by default the notebooks run on [nudaq](https://github.com/ssuai/nudaq), a numpy stand-in for CUDA-Q. It gives the same results in these notebooks but is not CUDA-Q.
-- The first code cell installs nudaq if it is missing (a few seconds), and the setup cell loads it with `import nudaq as cudaq`. The API is the same, so the code below is identical in both cases. The setup cell prints `target: nudaq-numpy`.
+- The first code cell installs nudaq if it is missing (a few seconds), and the setup cell loads it with `import nudaq as cudaq`. The API is the same, so the code below is identical in both cases. The setup cell prints the package and its version, for example `nudaq 0.2.0 | target: nudaq-numpy`.
 - **To run on the real CUDA-Q,** set `USE_CUDAQ` to `True` in the first code cell, or set the environment variable `USE_CUDAQ=1`. That cell installs CUDA-Q if it is missing (about a minute). On Colab, if `import cudaq` fails after the install, restart the runtime and run again.
 
 **Google Colab:** click the *Open in Colab* button in the table below and run the notebook top to bottom (Run All).
@@ -211,7 +211,7 @@ Chapters 1, 6, 8 and 9 have no numbered examples, so they have no notebooks. The
 The notebooks are written in English and mostly follow this order:
 
 1. **Title and learning goals:** which section of the book the example belongs to and what you will see.
-2. **Setup:** imports, the CUDA-Q version and target, and fixed random seeds.
+2. **Setup:** imports, the version and target of the package in use (nudaq or cudaq), and fixed random seeds.
 3. **The book's setup and key equations:** the example in plain words and the equations it uses.
 4. **numpy reference:** reproduces the book's numbers with numpy.
 5. **CUDA-Q implementation:** builds the circuit as an `@cudaq.kernel` and draws it with `cudaq.draw`. Results then come from `get_state`, `sample` or `observe`, as needed.
