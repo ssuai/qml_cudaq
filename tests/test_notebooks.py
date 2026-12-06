@@ -31,7 +31,7 @@ nbformat = pytest.importorskip("nbformat")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOTEBOOKS = sorted(glob.glob(os.path.join(ROOT, "ex*.ipynb")))
-REPO = "ssuai/qml_examples"
+REPO = "ssuai/qml_cudaq"
 NAME_RE = re.compile(r"^ex(\d+)-(\d+)_[a-z0-9]+(?:_[a-z0-9]+){0,2}\.ipynb$")
 FORBIDDEN = re.compile(r"\b(get_unitary|exp_pauli|set_target|make_kernel|cudaq\.vqe|cudaq\.run|"
                        r"cudaq\.optimizers|add_to_bloch_sphere|show_bloch_sphere)\b")
